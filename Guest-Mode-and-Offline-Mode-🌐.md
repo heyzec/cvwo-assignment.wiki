@@ -14,4 +14,4 @@ If your computer disconnects and becomes offline, the app will still work, and c
 3. Click on the Storage tab (Firefox) or Application tab (Chrome).
 4. Click on Local Storage.
 
-[[images/3.png]]
+[[images/inspecting-data.png]]
