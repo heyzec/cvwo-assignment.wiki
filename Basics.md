@@ -9,7 +9,7 @@ If you embrace convenience and chose to sign in via GitHub or Google,
 
 
 ## Creating your first task
-1. The page looks blank because you have no lists yet. Create one by clicking on the orange "New list" button in the sidebar.
+1. Initially, the app looks blank because you have no lists yet. Create one by clicking on the orange "New list" button in the sidebar.
 2. Fill up the title of the list and press OK.
 3. A yet-to-be created task appears. Create your first task by clicking anywhere on it.
 4. Enter the text of the task, and then the date and time of the deadline.
