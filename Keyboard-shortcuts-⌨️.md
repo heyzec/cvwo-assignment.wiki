@@ -4,7 +4,6 @@ These shortcuts are inspired by the vim text editor.
 |---|---|
 |`j`/`k`|Select the below/above task|
 |`i`/`A`|Edit selected* task|
-|Enter/Esc|Save current edits to the selected task|
 |`dd`|Delete selected task|
 |Enter/Space**|Mark selected task as done or undone|
 |Tab/`l`|Switch to next list|
